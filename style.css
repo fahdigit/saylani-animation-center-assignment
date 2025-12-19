@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+}
+.box {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.red {
+  background-color: red;
+  left: -200px;
+  animation: redMove 2s ease-out forwards;
+}
+
+.blue {
+  background-color: blue;
+  left: calc(100% + 200px);
+  animation: blueMove 2s ease-out forwards;
+  mix-blend-mode: screen; 
+}
+
+@keyframes redMove {
+  to {
+    left: 50%;
+  }
+}
+
+@keyframes blueMove {
+  to {
+    left: 50%;
+  }
+}
